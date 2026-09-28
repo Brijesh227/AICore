@@ -1,0 +1,89 @@
+1. Search Engine vs LLMs
+
+    Google ->
+        questions -> search an index -> rank relavant documents -> return result
+
+    ChatGPT ->
+        prompt -> learnt patterns -> predict next text -> generate response
+
+Search engine -> Retrieve
+LLMs -> generate
+
+- LLMs are predecting next word by using probablity
+
+    The capital of India is 
+        -> Delhi 90%
+        -> Kolkata 5%
+        -> Mumbai 3%
+
+- Modern llm has much larger context
+
+2. What knowledge does LLM contain:
+    - A trained neural network contains a very large collection of numbers called parameters or weights.
+    - During training these numbers are repeatedly adjusted.
+    - Models do not learn new thing automatically.
+
+3. Base Model
+    It's a model trained primarily to predict text.
+    - there are lots of other thing around base model
+        - guardrail
+        - tool acceess
+        - memory
+        - security
+        - safety training and lot more...
+
+
+4. Inference
+    - Generating some response from the trained model, output generation after prompt given
+
+5. Hallucination 
+    - Models confidently produce wrong answers.
+    - Hallucination occurs when an AI model generate information that appears plausible but is unsupported, incorrect, misleading and fabricated
+    
+    Fake fluency != Truthfulness
+    - Confidence in language is not confidence in truth.
+    
+    type of Hallucination
+    - invented facts
+    - incorrect combination
+    - outdated facts
+    - false precision
+
+    sometimes say "I don't know"
+    - assistant training
+    - system instructions
+    - weak pattern
+    - safety rules
+    - prompt wording
+
+    Possible way to reduce Hallucination:
+    - Ask to seprate facts from assumptions
+    - Ask for uncertainity
+    - Ask for sources
+    - use web search
+
+6. Tools extends the model
+    - web search
+    - calculator
+    - code execution
+    - weather
+    - location
+    - calendar
+    - Email
+    - Database
+    - files
+
+7. RAG:
+Retrieval gives external evidence.
+Generation converts it to useful response
+
+    Web search  - Retrieval
+    LLMs        - Generation
+
+Retrieval Augmented Generation - RAG
+
+8. Model data comes from:
+    - Training
+    - Context
+    - System
+    - Tools

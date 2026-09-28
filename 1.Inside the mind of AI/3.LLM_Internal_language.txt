@@ -1,0 +1,26 @@
+- Computers can not directly understand words
+
+    "Namaste AI is amazing"
+
+        - words represented by number
+        - Namaste = 78
+        - Ai = 12
+
+- Token 
+    - Prompts will broken down in smaller units called as token
+    - A token is a unit of text defined by a "Tokenizer".
+    - we are using subword tokenization
+    
+        un trust able 
+        [373 90349 562]
+
+    - https://platform.openai.com/tokenizer
+
+- Vocabulary & Token ID
+    The Vocabulary is the collection of tokens that the tokenizer knows how to represents directly.
+    Token       id 
+    --------------
+    "the"       10
+    " is"       11
+    "Java"      12
+    "Script"    13  

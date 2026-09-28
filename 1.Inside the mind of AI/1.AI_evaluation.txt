@@ -1,0 +1,80 @@
+Artificial intelligence
+- Ai is a science of making machines perform tasks that normally require human intelligence 
+- 1950 - Alan turing - can machine thinks?
+- 1956 - John McCarthy
+
+- play chess, recommend movie, write poem, selfie with other
+- IBM chess programme(Deep blue) defeated most powerful chess player.(1997)
+
+- Sythentic intelligence - create genuine machine intelligence
+- Artificial intelligence - simulates human intelligence
+
+Phases of AI:
+- Rule based AI (1950 - 1980)
+    - intelligence is simply a collection of Rules(if-else)
+    e.g, spam detector - find word like free, lottery using if else
+
+- Machine Learning (Example based learning)(90's)
+    - Infinite number of rule with if else, not working
+    e.g., F-R-E-E, FREEE, FREE!!!
+
+    - Give example to machine to learn like cat vs dog(using 1 million labeled picture), machine learn by patterns
+
+    - trainig data
+    - prediction
+    - learn pattern
+
+- Deep Learning (Neural network) (2000's)
+    - some researcher studied human brain and decide can we create artificial neuron, that can learn
+    e.g., Neural network can auto decide this eye in face, instead of telling this is 'eye'
+
+    - Image recognition - face unlock
+    - speech recognition
+    - translation
+    - GPU revolution + internet + large datasets - this fuels deep learning 
+
+- Computer Vision Revolution (2012)
+    - Machine could actually see
+    - Imagenet dataset - trained on large large neural network
+    - alexnet (alex & team)
+
+    - face unlock
+    - self driving car
+    - x ray
+
+- Natural language processing
+    - text is toughest to crack, why?
+        - I saw a man with a telescope, confusion - i have telescope or person have telescope
+        - The chicken is ready to eat
+    - very long period of time human can't crack it above problem, currently GPT has solved it
+    - Algorithm used:
+        Bag of words
+        N-grams
+        RNN - Recurrent neural network
+        LSTM - long - short term memory (better RNN)
+
+- Transformers (2017)
+    - Backbone of every new edge AI model
+    - "Attention is all you need" - researchpaper
+
+- Large Language Model
+    - Transformers trained on very very large large data
+    - What required: 
+        GPU - Compute
+        Data - internet
+
+- Gen AI:
+    Earlier AI use case
+    - classification
+    - prediction
+    - Recommendation
+
+    but now generate new thing(multi-modal(text,video,image))
+
+- The ChatGPT moment(Nov 2022)
+    - conversation
+    - RLHF
+    - memory
+    - context
+
+- Agentic AI (2025)
