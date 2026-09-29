@@ -10,6 +10,7 @@
     - Prompts will broken down in smaller units called as token
     - A token is a unit of text defined by a "Tokenizer".
     - we are using subword tokenization
+    - Tokenizer creates token based on how we can reuse that subword.
     
         un trust able 
         [373 90349 562]
@@ -24,3 +25,54 @@
     " is"       11
     "Java"      12
     "Script"    13  
+
+    Multiple technique for vocabulary building:
+    
+    - Byte Pair Encoding:
+        BPE builds a vocabulary by repeatedly merging frequently occuring neighbouring pieces.
+    
+    low     - 257
+    lower   - 257   er- 34 
+    lowest  - 257   est- 456
+
+    un trust able   - un & able is part of vocabulary by using BPE.
+    un manage able
+    un relate able
+
+    - WordPiece (select and match useful patterns)
+        Builds vocabulary piece based on how useful they are for representing the training data, often using a likelihood-based criterion.
+        It matches useful vocabulary piece, often using a longest-match-first style for each pre-tokenised word.
+
+        - play
+        - ####ing
+
+    - Unigram
+        Begins with a larger set of possible piece and gradually removes less useful ones.
+        somewhat exactly opposite of BPE.
+
+- Modern tokenizer usually break unfamiliar text into reusable subword units rather than treating every complete word as unique.
+- Two sentence with the same meaning do not necessarily have the same token count.
+
+- Context window:
+    context window is the amount of tokenised information a model can process within a request or active generation context
+    A language model does not have unlimited working memory
+    Every model has a limit on how many tokens it can process at once this is called the context window
+    context window may contains:
+        - system instructions
+        - your current prompt
+        - previous message
+        - upload document text
+        - Retrieved information
+        - Tool output
+        - model's generated response
+
+    - Context window is shared b/w what you send and what the model generates.
+    - long prompts != better results
+
+- Common misconception:
+    one token equal one word - no
+    token id represents meaning - no
+    one visible emoji equals one token - no
+    A larger vocabulary is always better - no
+    larger context means perfect memory - no (there is memory limit)
+    more tokens always produce a better answers - no
