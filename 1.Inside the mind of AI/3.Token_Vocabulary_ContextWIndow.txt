@@ -31,9 +31,9 @@
     - Byte Pair Encoding:
         BPE builds a vocabulary by repeatedly merging frequently occuring neighbouring pieces.
     
-    low     - 257
-    lower   - 257   er- 34 
-    lowest  - 257   est- 456
+    low      - 257
+    low er   - 257   er- 34 
+    low est  - 257   est- 456
 
     un trust able   - un & able is part of vocabulary by using BPE.
     un manage able
@@ -66,7 +66,7 @@
         - Tool output
         - model's generated response
 
-    - Context window is shared b/w what you send and what the model generates.
+    - Context window is shared between what you send and what the model generates.
     - long prompts != better results
 
 - Common misconception:

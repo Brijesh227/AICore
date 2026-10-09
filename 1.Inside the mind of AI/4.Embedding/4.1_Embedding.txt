@@ -1,0 +1,106 @@
+-------------
+1. Vector
+    A vector is simply an ordered collection of numbers.
+    It is a mathematical object. It can represent anything—or nothing meaningful.
+        [0.2, -0.7, 1.4, 0.9]
+
+2. Embedding
+    An embedding is a vector that has been learned to represent something.
+        "cat" → [0.21, -0.73, 0.45, ...]
+        "dog" → [0.19, -0.70, 0.48, ...]
+        "car" → [-0.82, 0.11, 0.93, ...]
+        These vectors are embeddings because a machine-learning model learned them to represent tokens/entities in a useful way.
+
+Every embedding is a vector, but not every vector is an embedding.
+Embedding allow system to compare broader meaning rather than only matching identical words.
+An embedding is not the meaning of a word. It is numerical representation that captures useful patterns about that word, patterns evolved as you train the model
+
+Vector
+  │
+  ├── coordinates of a point
+  ├── velocity
+  ├── image pixels
+  ├── mathematical calculation
+  │
+  └── Embedding
+        │
+        └── learned representation of something
+
+-------------
+
+Vectorisation:
+    - Vectorisation is the process of converting information into numerical vectors.
+    - vectors = array of number
+    - embedding = array of number but having some piece of meaning and relation
+    - [2, 5], [0.13, -8.5, 4.20, 1.24, -6.81]
+    - text, images, users, product or any information
+
+    - Vectorisation turns information into a form on which computers can perform mathematical operations.
+    - Rank fruits on 3 propeties: 
+        1. sweetness 
+        2. size 
+        3. crunchyness
+
+      Apple - [0.7, 0.4, 0.8]
+      Banana - [0.8, 0.6, 0.2]
+      carrot - [0.2, 0.5, 0.9]
+
+    - A modern embeddings models use thousands of dimensions, 
+      those dimensions are learned from data. dimensions are decide by model automatically
+    
+    - Embedding model
+        - Create numerical vectors of every token, each token gets its own embeddings
+
+Embedding:
+    - An embedding is a learned numerical vector representation of an item(token, word, sentence, image or user) 
+    that captures useful relationships with other items.
+    projector (visualize in n-dimensions): https://projector.tensorflow.org/
+
+        king    [0.81, 0.32, -0.52, 0.17]
+        queen   [0.79, 0.36, -0.48, 0.22]
+        Banana  [-0.24, 0.91, 0.11, -0.63]
+
+    - The model is not given these values by a human, During training, the embedding values are learned.
+    - The system observes how tokens are used across enormous amount of text.
+    - Words appering in simillar linguistic envrionments gradually develop useful numerical relationships.
+
+    - An embedding is not the meaning of a word. It is numerical representation that
+    captures useful patterns about that word, patterns evolved as you train the model
+
+    - dimensions in an embedding
+        more dimensions != more intelligence
+        higher dimensions can capture more complex patterns, but they also require more storage & computations
+        They emerge from usage patterns in data.
+            system repeatedly encounter sentence such as:
+             - javascript is used for web developement.
+             - python is popular for machine learning.
+             - Apples and banans are fruits.  
+
+        Through training, the numerical representation are adjusted so that useful relationships 
+        become encoded in the vector space.   - fine tuning      
+
+Semantic similarity:
+    it measures how close two pieces of text are in meaning
+    prompt a:
+        how do i center a div?
+
+    prompt b:
+        how can i align an html element in the middle of its parent?
+
+    Ai can relate these two sentence by Semantic similarity.
+
+    - A keyword-based system may struggle if it relies only on exact word overlap.
+    - An embedding-based system can represents both queries as vectors and discover that they are close in meaning.
+
+    - Embedding allow system to compare broader meaning rather than only matching identical words.
+
+
+- Embeddings capture relationships.
+- they do not independently verify facts, intent, quality or safety.
+    - Cosine similarity does not "understand" truth.
+    - two false statement can be Semantic similar.
+    - two text can be close in topic but disagree completely.
+        - javascript is the best language
+        - javascript is the worst language 
+            these might be in same direction
+

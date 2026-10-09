@@ -1,0 +1,68 @@
+-------------------
+Dot product: directional relationship aur vector lengths ka combined result.
+    just give idea about are vectors in same direction?
+        possitive = same direction
+        zero = 90 angle
+        negative = opposite direction
+Cosine similarity: lengths ke effect ko remove karke directions ki similarity. 
+
+-------------------
+
+- How do you find Semantic similarity:
+- Cosine similarity:
+    Cosine similarity compares the angle between two vectors.
+    It focuses more on direction than on absolute length.
+
+        if angle θ close to 0
+        Cos(θ) close to 1
+        - similar vector
+
+        angle θ close to 90
+        Cos(θ) close to 0
+        orthogonal vector
+
+        angle θ close to 180
+        Cos(θ) close to -1
+        opposite vector
+
+    If two vector point in similar direction, the represented concepts may be similar.
+
+Eucledian & manhanttan distance: https://www.youtube.com/watch?v=p3HbBlcXDTE
+
+Eucledian -> how flight go from point 1 to point 2
+Manhanttan -> how car go from point 1 to point 2
+
+Cosine similarity - https://www.youtube.com/watch?v=ieMjGVYw9ag
+                  - https://chatgpt.com/share/6ac870d3-9150-83ec-80a1-b68c2efcfdc8
+                  - https://www.learndatasci.com/glossary/cosine-similarity/
+
+    - cosine between -1 to 1
+    cosine_distance = 1 - cosine_similarity
+
+    Eucledian - distance by pythagoras
+    Manhanttan - ploting on x + ploting on y
+    Cosine similarity - angle between 2 point
+
+    tan, cos, sin real life- https://www.youtube.com/watch?v=o6nFv0UfEdI
+    tan =   opposite side
+            ----------
+                Adjacent side (nicheni)
+
+    sin =   opposite
+            --------
+            Hypotenuse (karn)
+
+    cos =   Adjacent
+            --------
+            Hypotenuse
+
+    SOHCAHTOA 
+
+- Cosine similarity is useful two pieces of text can contain different amounts of detail but
+still express the same general intent.
+- Cosine similarity does not "understand" truth.
+    - two false statement can be Semantic similar.
+    - two text can be close in topic but disagree completely.
+        - javascript is the best language
+        - javascript is the worst language 
+            these might be in same direction
