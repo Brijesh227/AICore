@@ -6,6 +6,9 @@ Dot product: directional relationship aur vector lengths ka combined result.
         negative = opposite direction
 Cosine similarity: lengths ke effect ko remove karke directions ki similarity. 
 
+Dot Product (must watch): https://www.youtube.com/watch?v=BKwKRIUKv64&list=PLWK4G_wItH7A1OOb_FjbE9WVTDfyiN-oJ&index=2
+Full algebra(must watch first 3): https://www.youtube.com/playlist?list=PLWK4G_wItH7A1OOb_FjbE9WVTDfyiN-oJ
+ChatGPT explanation: https://chatgpt.com/share/6b348cfa-a0e0-83e8-9c6e-27c86efbe237
 -------------------
 
 - How do you find Semantic similarity:
@@ -33,7 +36,6 @@ Eucledian -> how flight go from point 1 to point 2
 Manhanttan -> how car go from point 1 to point 2
 
 Cosine similarity - https://www.youtube.com/watch?v=ieMjGVYw9ag
-                  - https://chatgpt.com/share/6ac870d3-9150-83ec-80a1-b68c2efcfdc8
                   - https://www.learndatasci.com/glossary/cosine-similarity/
 
     - cosine between -1 to 1
@@ -46,7 +48,7 @@ Cosine similarity - https://www.youtube.com/watch?v=ieMjGVYw9ag
     tan, cos, sin real life- https://www.youtube.com/watch?v=o6nFv0UfEdI
     tan =   opposite side
             ----------
-                Adjacent side (nicheni)
+            Adjacent side (nicheni)
 
     sin =   opposite
             --------

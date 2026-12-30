@@ -14,7 +14,7 @@ Phases of AI:
     - intelligence is simply a collection of Rules(if-else)
     e.g, spam detector - find word like free, lottery using if else
 
-- Machine Learning (Example based learning)(90's)
+- Machine Learning (Example based learning)(1990's)
     - Infinite number of rule with if else, not working
     e.g., F-R-E-E, FREEE, FREE!!!
 

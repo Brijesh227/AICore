@@ -1,6 +1,6 @@
 -------------
 1. Vector
-    A vector is simply an ordered collection of numbers.
+    A vector is simply an ordered collection of numbers. (array of number)
     It is a mathematical object. It can represent anything—or nothing meaningful.
         [0.2, -0.7, 1.4, 0.9]
 
@@ -25,6 +25,9 @@ Vector
   └── Embedding
         │
         └── learned representation of something
+
+The representation may later change as the model process the context.
+The same token can develop different contextual representations depending on the sentence around it
 
 -------------
 
@@ -91,16 +94,56 @@ Semantic similarity:
 
     - A keyword-based system may struggle if it relies only on exact word overlap.
     - An embedding-based system can represents both queries as vectors and discover that they are close in meaning.
-
     - Embedding allow system to compare broader meaning rather than only matching identical words.
 
 
 - Embeddings capture relationships.
 - they do not independently verify facts, intent, quality or safety.
-    - Cosine similarity does not "understand" truth.
-    - two false statement can be Semantic similar.
-    - two text can be close in topic but disagree completely.
-        - javascript is the best language
-        - javascript is the worst language 
-            these might be in same direction
 
+The model needs both identity and order
+    - identity + order both matters
+
+    - Dog bites man
+    - Man bites Dog
+
+    The embedding tells the model which token is present.
+    Position information helps tells the model where the token appears 
+    
+- token embedding vs text embedding
+    token = "I love JavaScript" where each word represented by individual vector 
+            I -> [...]
+            love -> [...]
+            javascript -> [...]
+
+    text = "I love JavaScript" one sentence is represented by one vector
+
+        I love javascript = [0.023,0.31,...]
+
+    - Token embeddings help and LLM process individual tokens.
+    - Text embeddings helps applications compare and retrieve larger pieces of content.
+
+- The representation may later change as the model process the context.
+- The same token can develop different contextual representations depending on the sentence around it
+    - I am eating the Apple.
+    - Apple has launched new device
+
+🔴 An embedding is a dictionary of tokens
+✅ An embedding is a numerical representation capturing learned relationships.
+
+🔴 Each dimension has one clear human meaning
+✅ Meaning is distributed across many dimensions.
+
+🔴 Similar embeddings mean identical meaning
+✅ They may indicate topic similarity, association, opposition, category membership, or shared context.
+
+🔴 Embedding similarity proves a statement is true
+✅ Similarity measures relatedness, not truth.
+
+🔴 One embedding model works equally well for every task
+✅ Performance depends on: Language, Domain, Data type, Text length, Training objective, etc
+
+🔴 Visual clusters perfectly represent the original space
+✅ Two-dimensional and three-dimensional projections lose information.
+
+🔴 A larger embedding dimension is always better
+✅ Larger representations create trade-offs in storage, latency, cost, and quality.

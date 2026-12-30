@@ -1,0 +1,35 @@
+How modern LLM handle context (Contextulisation)
+
+- In a transformerbased language model the token first receives and initial token embeddings 
+  then model processes it together with the surrounding tokens
+  
+  Through multiple layers the Representation become contextualized.
+
+  This means the representation of "bank" in: 
+    - I deposited money in the bank 
+
+  can become different from the representation of "bank" in: 
+    - We sat beside the river bank
+
+- The initial token maybe the same but after the model processes the complete sentence, it's internal representation changes according to context
+- Embedding represents the pattern in data that may not want the system to reproduce
+
+
+- An embeding is a General technique for representing information numerically
+- Embeddings in Recommendation:
+    youtube algo, social media
+- Embeddings in clustering:
+    thousands of student questions, comments, queries
+    - grouping support tickets
+    - detecting repeatiotions
+- Embeddings in RAG:
+    similarity serach in chunks
+- Embeddings in duplicate detection
+- Embeddings in classification
+    classify support message
+    billing - tech issue - refunds - auth acceess
+- multi modal embedding
+    - text to image Search
+    - image similarity
+    - visual Recommendation
+
